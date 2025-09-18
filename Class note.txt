@@ -1,0 +1,21 @@
+This is my introduction to version control.
+To change the username you run git config --global user.name "Oyetade"
+for e mail use user.email
+
+What is the difference between software engineering and software development?
+A software engineer designs, develops, test, deploy and maintain using engineering principles.
+Sofware development deals with writing code, debugging,building applications (implementing)
+All software engineers are sofware developers but not all softwae developers are sfotware engineers.
+
+
+Contents of software engineering
+1.Foundations (Algorithm, Data Structures, computational thinking) DSA
+2. Design and Architecture ---- OOP (Object oriented programming)
+3. SDLC (Software Development Life Cycle) -- Design solutiions, testing, deployment, maintenace/scaling
+4. tools and system- version control (git, github, gitlab)
+                    IDEs and Editors (Vs code, Intellij,Jupiter notebook, Google collabs)
+                    Package managers (npm, pip, maven)
+                    Cloud Platform (AWS, Azure, GCP)
+                    Databases (SQL and noSQL)
+5. Speialized Areas------ web development (frontend, backend fullstack), mobile development (Android,IOS, crosss platform), System embedded sofware, machine learning and AI, devops and cloud engineering, cybersecurity
+6. Professional Practices -- Documentations/tehnical writing, code reviews, collaboration ethics..
